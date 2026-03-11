@@ -1,0 +1,16 @@
+{
+  "name": "my-http-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Phinehas",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
